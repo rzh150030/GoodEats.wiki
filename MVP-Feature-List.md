@@ -1,1 +1,5 @@
-- Create/edit/delete
+- Create/edit/delete recipes
+- Favorite and unfavorite a recipe
+- Write a review and rate a recipe
+- Search for recipes
+- Categories
