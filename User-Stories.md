@@ -13,3 +13,4 @@
 ### As a user, I should be able to rate and review a recipe and read other people's reviews
 - A star rating system should show the average ratings and number of users that rated
 - I can delete and edit any reviews that I write
+- I can read but not delete other people's reviews
