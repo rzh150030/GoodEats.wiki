@@ -16,3 +16,10 @@
 - I can read but not delete other people's reviews
 ### As a user, I should be able to find recipes through a search bar that will match names typed in
 - Display a search page results filled with matching recipes
+
+## Unauthenticated User
+### As a user, I should be able to sign up or log in
+- Log in/sign up options should be displayed 
+### As a user, I can search for decks in the search bar or search through categories
+### As a user, I can see the reviews and ratings for a recipe
+- I cannot review or rate unless I am logged in 
