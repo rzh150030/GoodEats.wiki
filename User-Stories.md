@@ -15,3 +15,4 @@
 - I can delete and edit any reviews that I write
 - I can read but not delete other people's reviews
 ### As a user, I should be able to find recipes through a search bar that will match names typed in
+- Display a search page results filled with matching recipes
