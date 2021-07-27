@@ -1,6 +1,6 @@
 ## Authenticated User
 ### As a user, I should be able to create, edit, and delete recipes.
-- Have a button that will direct users to a page where they will fill out the form with ingredients, steps, and categories
+- Have a button that will direct users to a page where they will fill out the form with ingredients, steps, and category
   - I can add as many steps and ingredients as I need or delete the ones I don't need 
   - The recipes should only update when I click on save recipe button
 - Users can see their own recipes on their profile page 
