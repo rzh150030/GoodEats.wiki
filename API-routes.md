@@ -7,7 +7,7 @@
 ## favorites
 - `GET /api/favorites/:id` - get all user's favorited recipes
 - `POST /api/favorites/create` - favorite a recipe
-- `DELETE /api/favorites/delete/:id - unfavorite a recipe
+- `DELETE /api/favorites/delete/:id` - unfavorite a recipe
 ## categories
 - `GET /api/categories` - get all categories
 - `GET /api/categories/:id/recipes` - get all recipes in a certain category
