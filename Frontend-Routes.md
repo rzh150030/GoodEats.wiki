@@ -2,3 +2,9 @@
   - `RecipeForm`
 - `/recipe/edit/:id`
   - `RecipeEditForm`
+- `/recipe/:id`
+  - `RecipePage`
+- `/profile/:id`
+  - `UserProfile`
+- `/GoodEats`
+  - `Home`
