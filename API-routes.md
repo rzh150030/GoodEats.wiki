@@ -1,5 +1,5 @@
 ## recipes
-- `GET /api/recipes/user/` - get all user's recipes
+- `GET /api/recipes/user/:id` - get all user's recipes
 - `GET /api/recipes/:id` - get a specific recipe
 - `POST /api/recipes/create` - create new recipe
 - `PATCH /api/recipes/edit/:id` - create, update, delete ingredients, directions, and name in recipe
