@@ -1,6 +1,6 @@
 ## recipes
 - `GET /api/recipes/user/:id` - get all user's recipes
-- `GET /api/recipes/:id` - get a specific recipe
+- `GET /api/recipes/:id` - get a specific recipe along with its details
 - `POST /api/recipes/create` - create new recipe
 - `PATCH /api/recipes/edit/:id` - create, update, delete ingredients, directions, and name in recipe
 - `DELETE /api/recipes/:id` - delete a recipe and all it's associated contents
