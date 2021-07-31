@@ -6,7 +6,7 @@
 - `DELETE /api/recipes/:id` - delete a recipe and all it's associated contents
 ## favorites
 - `GET /api/favorites/:id` - get all user's favorited recipes
-- `POST /api/favorites/create` - favorite a recipe
+- `POST /api/favorites/favor/:id` - favorite a recipe
 - `DELETE /api/favorites/delete/:id` - unfavorite a recipe
 - `GET /api/favorites/recipe/:id` - get favorite status of current recipe
 ## categories
