@@ -19,4 +19,4 @@
 - `GET /api/reviews/:id` - get all reviews for a recipe
 - `POST /api/reviews/create/:id` - create a review for a recipe
 - `DELETE /api/reviews/delete/:id` - delete a recipe's review 
-- `PUT /api/reviews/:id` - edit a recipe's review
+- `PUT /api/reviews/update/:id` - edit a recipe's review
